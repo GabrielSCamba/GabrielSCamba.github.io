@@ -105,6 +105,12 @@
     }
     .cert-badge.ms { background: #0f6cbd; }
     .cert-badge.db { background: #e0412b; }
+    .cert-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+    .cert-img { width: 88px; height: 88px; object-fit: contain; }
+    .cert-fallback { border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 700; font-size: .85rem; }
+    .cert-fallback.ms { background: #0f6cbd; }
+    .cert-fallback.db { background: #e0412b; }
+    .cert-code { font-size: .75rem; font-weight: 700; color: var(--muted); background: var(--bg); border: 1px solid var(--border); padding: 3px 8px; border-radius: 6px; }
     .cert h3 { font-size: 1rem; line-height: 1.35; }
     .cert .issuer { color: var(--muted); font-size: .86rem; }
     .cert .verify { margin-top: auto; color: var(--primary); font-weight: 600; font-size: .86rem; }
@@ -238,25 +244,37 @@
       <p class="section-sub">Clique em uma certificação para ver a credencial verificada.</p>
       <div class="cert-grid">
         <a class="card cert" href="https://credentials.databricks.com/cfe25a65-976a-4623-9435-2c2d221010f1#acc.liNrPH65" target="_blank" rel="noopener">
-          <div class="cert-badge db">DB</div>
+          <div class="cert-top">
+            <img class="cert-img" src="badges/databricks-data-engineer-associate.png" alt="Badge Databricks Certified Data Engineer Associate" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'cert-img cert-fallback db',textContent:'DB'}))">
+            <span class="cert-code">Associate</span>
+          </div>
           <h3>Databricks Certified Data Engineer Associate</h3>
           <div class="issuer">Databricks</div>
           <div class="verify">Ver credencial →</div>
         </a>
         <a class="card cert" href="https://learn.microsoft.com/api/credentials/share/en-us/GabrielSilveiraCamba-4389/DF208D50D27425F5?sharingId=A5F0C78B99B7D187" target="_blank" rel="noopener">
-          <div class="cert-badge ms">DP-700</div>
+          <div class="cert-top">
+            <img class="cert-img" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-associate-badge.svg" alt="Badge Microsoft Certified Associate" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'cert-img cert-fallback ms',textContent:'DP-700'}))">
+            <span class="cert-code">DP-700</span>
+          </div>
           <h3>Fabric Data Engineer Associate</h3>
           <div class="issuer">Microsoft</div>
           <div class="verify">Ver credencial →</div>
         </a>
         <a class="card cert" href="https://learn.microsoft.com/api/credentials/share/en-us/GabrielSilveiraCamba-4389/7582D953AD137453?sharingId=A5F0C78B99B7D187" target="_blank" rel="noopener">
-          <div class="cert-badge ms">DP-900</div>
+          <div class="cert-top">
+            <img class="cert-img" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Badge Microsoft Certified Fundamentals" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'cert-img cert-fallback ms',textContent:'DP-900'}))">
+            <span class="cert-code">DP-900</span>
+          </div>
           <h3>Azure Data Fundamentals</h3>
           <div class="issuer">Microsoft</div>
           <div class="verify">Ver credencial →</div>
         </a>
         <a class="card cert" href="https://learn.microsoft.com/api/credentials/share/en-us/GabrielSilveiraCamba-4389/70CE97C2965F0BF2?sharingId=A5F0C78B99B7D187" target="_blank" rel="noopener">
-          <div class="cert-badge ms">AZ-900</div>
+          <div class="cert-top">
+            <img class="cert-img" src="https://learn.microsoft.com/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Badge Microsoft Certified Fundamentals" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'cert-img cert-fallback ms',textContent:'AZ-900'}))">
+            <span class="cert-code">AZ-900</span>
+          </div>
           <h3>Azure Fundamentals</h3>
           <div class="issuer">Microsoft</div>
           <div class="verify">Ver credencial →</div>
