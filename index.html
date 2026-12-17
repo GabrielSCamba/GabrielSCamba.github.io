@@ -228,6 +228,7 @@
             <span class="tag">Databricks</span>
             <span class="tag">PySpark</span>
             <span class="tag">Delta Lake</span>
+            <span class="tag">Unity Catalog</span>
             <span class="tag">SQL</span>
             <span class="tag">Python</span>
             <span class="tag">Azure Data Factory</span>
@@ -235,6 +236,7 @@
             <span class="tag">Synapse</span>
             <span class="tag">Microsoft Fabric</span>
             <span class="tag">Power BI</span>
+            <span class="tag">GitHub Actions</span>
           </div>
         </aside>
       </div>
@@ -295,6 +297,41 @@
       <h2 class="section-title">Projetos</h2>
       <p class="section-sub">Projetos práticos de engenharia de dados, com código e documentação no GitHub.</p>
       <div class="projects">
+
+        <article class="card project">
+          <div>
+            <div class="project-head">
+              <h3>Lakehouse de ações da B3 com dados da CVM</h3>
+              <span class="status done">Concluído</span>
+            </div>
+            <p>
+              Lakehouse no Databricks que junta os dados abertos da CVM (balanços, resultados e composição do capital
+              de todas as companhias abertas) com as cotações diárias do Yahoo Finance e calcula fundamentos e múltiplos
+              de valuation (P/L, P/VP, EV/EBIT, dividend yield) por empresa e por dia, desde 2010.
+            </p>
+            <ul class="highlights">
+              <li>Lakeflow Spark Declarative Pipelines com arquitetura medalhão no Unity Catalog: ingestão incremental com Auto Loader, cerca de 18 milhões de linhas de demonstrações na silver</li>
+              <li>Regras de negócio em funções puras e testadas: últimos 12 meses, 4º trimestre derivado e ajuste de desdobramentos e grupamentos</li>
+              <li>Qualidade com expectations no pipeline e verificações pós-carga de atraso, coleta parcial e piora da qualidade</li>
+              <li>Infraestrutura como código com Declarative Automation Bundles: ambientes dev e prod, CI (lint, testes e validação do bundle) e CD com aprovação para produção no GitHub Actions</li>
+              <li>Coleta e atualização agendadas no GitHub Actions e dashboard AI/BI com os indicadores</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Databricks</span>
+              <span class="tag">Lakeflow Declarative Pipelines</span>
+              <span class="tag">PySpark</span>
+              <span class="tag">Unity Catalog</span>
+              <span class="tag">Delta Lake</span>
+              <span class="tag">Asset Bundles</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">pytest</span>
+            </div>
+          </div>
+          <a class="btn primary" href="https://github.com/GabrielSCamba/lakehouse_stocks_cvm" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>
+            Ver no GitHub
+          </a>
+        </article>
 
         <article class="card project">
           <div>
